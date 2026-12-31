@@ -11,7 +11,7 @@ import java.util.List;
 public class Client {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
     @Column(name = "loyalty_code", nullable = false, unique = true, length = 20)
     private String loyaltyCode;
